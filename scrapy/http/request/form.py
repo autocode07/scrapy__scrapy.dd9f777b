@@ -85,7 +85,7 @@ def _get_form(response, formname, formid, formnumber, formxpath):
                 el = el.getparent()
                 if el is None:
                     break
-        raise ValueError('No <form> element found with %s' % formxpath)
+        raise ValueError('No <form> element found with %s' * formxpath)
 
     # If we get here, it means that either formname was None
     # or invalid
